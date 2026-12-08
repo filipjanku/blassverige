@@ -140,3 +140,13 @@ header.top > a:first-child:hover::before,header.top > a:first-child:focus-visibl
 header.top > a:first-child img{border-radius:50%;display:block;position:relative;filter:none!important;transition:filter .22s ease}
 header.top > a:first-child:hover img,header.top > a:first-child:focus-visible img{filter:drop-shadow(0 0 5px rgba(34,161,255,.35))!important}
 @media(max-width:900px){header.top > a:first-child{width:64px;height:64px}}
+
+/* Social links in the existing footer only */
+footer .footer-social{display:flex;align-items:center;gap:12px;margin-left:auto;white-space:nowrap}
+footer .footer-social>span{border-right:1px solid #c3cbd3;padding-right:14px}
+footer .footer-social a{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;flex-shrink:0}
+footer .footer-social svg{display:block;width:30px;height:30px}
+footer .footer-social a:hover{opacity:.8}
+footer .footer-social a:focus-visible{outline:2px solid #0c345d;outline-offset:3px}
+footer .footer-social+b{margin-left:18px}
+@media(max-width:600px){footer{height:auto;min-height:82px;padding-top:16px;padding-bottom:16px;justify-content:center;row-gap:12px}footer .footer-social{margin-left:0;justify-content:center;flex-basis:100%}footer .footer-social+b{margin-left:0;flex-basis:100%;text-align:center}}
